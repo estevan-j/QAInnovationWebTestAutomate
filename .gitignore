@@ -3,13 +3,11 @@
 # Learn more about .gitignore:
 #     https://www.atlassian.com/git/tutorials/saving-changes/gitignore
 
-# Chrome drivers
-drivers/chrome/**
-!drivers/chrome/.gitkeep
+# Drivers
+drivers/
 
 #Captcha
-captcha/**
-!drivers/captcha/.gitkeep
+captcha/
 
 # Node artifact files
 node_modules/
